@@ -27,13 +27,8 @@
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anselmoarthur147-ux&theme=github_dark" alt="Resumo do perfil" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anselmoarthur147-ux&theme=github_dark" height="180" alt="Estatísticas" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anselmoarthur147-ux&theme=github_dark&utcOffset=-3" height="180" alt="Horário dos commits" />
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anselmoarthur147-ux&theme=github_dark" height="180" alt="Linguagens por repositório" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anselmoarthur147-ux&theme=github_dark" height="180" alt="Linguagens por commit" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anselmoarthur147-ux&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" alt="Gráfico de contribuições" />
 
 </div>
 
